@@ -61,7 +61,7 @@ Social practice: university-organized summer community service and winter hometo
 
 <strong>Provincial Third Prize · Completed | Role:</strong> algorithm development and evaluation
 
-Developed an SSVEP EEG signal-classification pipeline covering signal preprocessing, feature modeling, classifier training and evaluation, with controlled comparisons, independent result checks and reproducible archives. Provincial Third Prize; did not advance to the National Finals. Completed on November 29, 2026. The organizer reported 90.97% formal algorithm accuracy; this was not independently recomputed from formal ground truth. Code and frozen models: https://github.com/Dsegnr/aic2026-ssvep.
+Developed an SSVEP EEG signal-classification pipeline covering signal preprocessing, feature modeling, classifier training and evaluation, with controlled comparisons, independent result checks and reproducible archives. Provincial Third Prize. Completed on November 29, 2026. The organizer reported 90.97% formal algorithm accuracy; this was not independently recomputed from formal ground truth. Code and frozen models: https://github.com/Dsegnr/aic2026-ssvep.
 
 
 ### [Xingtu · Job-capability knowledge graph platform](https://github.com/Talent-Star-Map/XINGTU)
