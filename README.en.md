@@ -57,11 +57,11 @@ Social practice: university-organized summer community service and winter hometo
 
 [Browse all public projects and tools](PROJECTS.md)
 
-### AIC · EEG feature extraction and recognition (SSVEP)
+### [AIC · EEG feature extraction and recognition (SSVEP)](https://github.com/Dsegnr/aic2026-ssvep)
 
-<strong>Provincial Second Prize · National Finals Qualification (provisional results) | Role:</strong> algorithm development and evaluation
+<strong>Provincial Third Prize · Completed | Role:</strong> algorithm development and evaluation
 
-Developing an SSVEP EEG signal-classification pipeline covering signal preprocessing, feature modeling, classifier training and evaluation, with controlled comparisons, independent result checks and reproducible archives. Listed for Provincial Second Prize and National Finals qualification; results under public review through November 27, 2026.
+Developed an SSVEP EEG signal-classification pipeline covering signal preprocessing, feature modeling, classifier training and evaluation, with controlled comparisons, independent result checks and reproducible archives. Provincial Third Prize; did not advance to the National Finals. Completed on November 29, 2026. The organizer reported 90.97% formal algorithm accuracy; this was not independently recomputed from formal ground truth. Code and frozen models: https://github.com/Dsegnr/aic2026-ssvep.
 
 
 ### [Xingtu · Job-capability knowledge graph platform](https://github.com/Talent-Star-Map/XINGTU)
@@ -239,7 +239,7 @@ The Copyright Protection Center of China accepted five software copyright regist
 
 - Zhengda Cup National College Student Market Research and Analysis Competition: passed the individual knowledge test with 87 points; preparing for the team practical competition.
 
-- AIC EEG Feature Extraction and Recognition (SSVEP) | Provincial Second Prize · National Finals Qualification (provisional results) | 2026
+- AIC EEG Feature Extraction and Recognition (SSVEP) | Provincial Third Prize · Completed | 2026
 
 - Group Programming Ladder Tournament (中国高校计算机大赛·团体程序设计天梯赛) | 2026 participation
 

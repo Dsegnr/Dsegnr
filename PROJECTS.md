@@ -26,3 +26,7 @@
 私有项目、个人档案、申请原件和运行凭据不随本目录公开。
 
 - [小星独立桌宠](https://github.com/Dsegnr/xiaoxing-desktop)：Electron 透明视频桌宠，支持本地偏好与动作包配置。
+
+## AIC 脑电信号特征提取与识别（SSVEP）
+
+[源码与冻结模型](https://github.com/Dsegnr/aic2026-ssvep) · 省赛三等奖，未晋级国赛，2026.11结项。担任队长，赛方反馈正式算法准确率90.97%（非独立真值复算）。
