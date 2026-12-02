@@ -112,9 +112,9 @@
 围绕边坡监测场景，结合监测数据分析与 Web 系统，提供监测点管理、设备状态、分级预警、历史记录及三维地形展示。
 
 - 除硬件外，独立完成前端、后端、数据库及核心软件算法开发，打通监测数据处理、分级预警、历史记录与三维可视化，完成系统测试及部署。
-- 整理独立 Web 源码快照与演示说明；三维场景用于监测与地形关系展示。相关公开数据成果见下方 ScienceDB 条目。
+- 线上演示已下线。公开仓库提供 Web 源码和本地运行说明。三维场景用于监测与地形关系展示。相关公开数据成果见下方 ScienceDB 条目。
 
-[演示与本地运行说明](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
+[本地运行说明](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
 
 ### [畅途灵控 · 多路口交通协同与 GIS 决策工作台](https://github.com/Dsegnr/changtu-lingkong)
 
@@ -298,7 +298,7 @@
 - [changtu-lingkong](https://github.com/Dsegnr/changtu-lingkong)　畅途灵控 · 多路口交通协同与 GIS 决策工作台
 - [Class](https://github.com/Dsegnr/Class)　Class · 班级事务空间
 
-- [landslide-sentinel-web](https://github.com/Dsegnr/landslide-sentinel-web)　边坡哨兵 Web：多传感器监测、分级预警与三维情景展示，仓库附在线演示及普通账号。
+- [landslide-sentinel-web](https://github.com/Dsegnr/landslide-sentinel-web)　边坡哨兵 Web：多传感器监测、分级预警与三维情景展示，可下载源码并在本地运行。
 
 - [sentinel-secops](https://github.com/Dsegnr/sentinel-secops)　Sentinel 本地安全研判与防御工具原型，包含 CLI、Web 工作台与测试，不含知识库和案件数据
 

@@ -5,7 +5,7 @@
 | 方向 | 项目 | 内容 |
 | --- | --- | --- |
 | 工程 | [星图 XINGTU](https://github.com/Talent-Star-Map/XINGTU) | 团队岗位能力图谱与人岗匹配平台，负责业务模块、三维图谱、验证和部署 |
-| 工程 | [边坡哨兵](https://github.com/Dsegnr/landslide-sentinel-web) | 河南赛区省级二等奖；负责软件系统，公开 Web 源码与本地体验说明 |
+| 工程 | [边坡哨兵](https://github.com/Dsegnr/landslide-sentinel-web) | 河南赛区省级二等奖；负责软件系统。线上演示已下线，可下载 Web 源码并在本地体验 |
 | 工程 | [畅途灵控](https://github.com/Dsegnr/changtu-lingkong) | 多路口仿真、控制验证和GIS工作台；阶段归档 |
 | 工程 | [小星独立桌宠](https://github.com/Dsegnr/xiaoxing-desktop) | 独立开发的 Electron 桌宠，支持本地偏好与动作包配置 |
 | 工程 | [Class](https://github.com/Dsegnr/Class) | 班级事务与材料收集应用，公开合成示例源码 |

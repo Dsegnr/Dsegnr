@@ -97,9 +97,9 @@ Electron transparent-video companion with 16 motion clips, configurable motion p
 <strong>Technologies:</strong> Python · React · TypeScript · FastAPI · SQLAlchemy · 3D visualization
 
 - Developed the frontend, backend, database and core software algorithms, covering monitoring-data processing, graded warnings, historical records and 3D visualization; handled testing and deployment. Hardware was developed by teammates.
-- Published a separate Web source snapshot and demonstration guide. Third-party frameworks and upstream data retain their original attribution.
+- The hosted demo has been retired. The public repository contains the Web source and local setup instructions. Third-party frameworks and upstream data retain their original attribution.
 
-[Demonstration and local setup guide](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
+[Local setup guide](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
 
 Award: Henan Provincial Second Prize, 10th China (International) Sensor Innovation and Entrepreneurship Competition (2026).
 
@@ -270,7 +270,7 @@ The Copyright Protection Center of China accepted five software copyright regist
 - [changtu-lingkong](https://github.com/Dsegnr/changtu-lingkong)　Changtu Lingkong · Traffic coordination and GIS workbench
 - [Class](https://github.com/Dsegnr/Class)　Class · Class administration workspace
 
-- [landslide-sentinel-web](https://github.com/Dsegnr/landslide-sentinel-web) — Landslide Sentinel Web: sensor monitoring, graded warning and 3D scenario visualization; includes a public demo and viewer login.
+- [landslide-sentinel-web](https://github.com/Dsegnr/landslide-sentinel-web) — Landslide Sentinel Web: sensor monitoring, graded warning and 3D scenario visualization; source and local setup instructions are available.
 
 - [sentinel-secops](https://github.com/Dsegnr/sentinel-secops) — Local defensive-security prototype with CLI, Web workbench and tests; excludes personal knowledge and case data.
 
