@@ -70,9 +70,9 @@
 
 ### [AIC · 脑电信号特征提取与识别（SSVEP）](https://github.com/Dsegnr/aic2026-ssvep)
 
-<strong>省赛三等奖 · 已结项</strong>　｜　<strong>角色：</strong>算法开发与评测
+<strong>省赛三等奖 · 已结项</strong>　｜　<strong>角色：</strong>队长，负责算法开发与评测
 
-围绕稳态视觉诱发电位（SSVEP）脑电信号分类，开展信号预处理、特征建模、分类器训练与评测；负责实验对照、结果复核及可复现归档。获省赛三等奖；已结项。赛方反馈正式算法准确率90.97%。源码与冻结模型：https://github.com/Dsegnr/aic2026-ssvep 。
+负责 SSVEP 信号预处理、特征建模与算法评测，组织实验对照与结果复核。赛方反馈正式算法准确率为 90.97%。
 
 
 ### [星图 · 岗位能力图谱动态演化与分析系统](https://github.com/Talent-Star-Map/XINGTU)
@@ -122,6 +122,8 @@
 
 <strong>技术栈：</strong>Python · SUMO · SuperMap GIS · React · TypeScript
 
+2025 年，随团队以畅途灵控参加学校第二届“讯飞杯”AI+城市方向。
+
 延续早期畅途灵控方向，研究多路口交通信号协同，构建策略对照、地图回放与证据追溯工作台。
 
 - 构建连通路网仿真，跟踪同车跨路口身份与全程耗时；比较固定、压力与联合控制，分析下游接收空间、回堵及逐车损益。
@@ -150,7 +152,7 @@
 
 ### [噪声自适应量子编译器](https://github.com/Dsegnr/ccf-quantum-compiler)
 
-<strong>CCF 量旋杯 · 算法赛道</strong>　｜　<strong>角色：</strong>算法实现与评测
+<strong>CCF 量旋杯 · 算法赛道</strong>　｜　<strong>角色：</strong>队长，负责算法实现与评测
 
 <strong>技术栈：</strong>Python · Cirq · SABRE · NISQ
 
@@ -240,11 +242,12 @@
 - 中国国际大学生创新大赛（2026）：省级三等奖｜嘉粮守护 · 团队成员
 - 高教社杯全国大学生数学建模竞赛：河南赛区省级一等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)）
 
-- 蓝桥杯全国软件和信息技术专业人才大赛：C/C++ 程序设计大学 B 组河南赛区一等奖、全国总决赛三等奖｜2026
+- 第十七届蓝桥杯全国大学生软件和信息技术大赛：C/C++ 程序设计大学 B 组河南赛区一等奖、全国总决赛三等奖｜2026
+- 第八届全球校园人工智能算法精英大赛（AIC）脑电信号特征提取与识别：省赛三等奖｜2026
 - 全球校园人工智能算法精英大赛（AIC）多模态目标检测赛项：省赛三等奖｜2026
 - APMCM 亚太地区大学生数学建模竞赛（中文赛项）：本科组二等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)）
 - “华数杯”全国大学生数学建模竞赛：本科生组全国三等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/huashubei-2026)）
-- “挑战杯”院赛二等奖｜2026
+- “挑战杯”中国大学生创业计划大赛：信息学院初赛二等奖｜“粮心”守护 · 2026.03 · [学院公示](https://computer.haut.edu.cn/info/1008/31132.htm)
 - 河南工业大学 2025 年度“三好学生”｜2026.05
 
 ## 证书
@@ -267,8 +270,7 @@
 
 - “正大杯”全国大学生市场调查与分析大赛：个人知识赛网考87分合格，团队实践赛筹备中。
 
-- 第八届全球校园人工智能算法精英大赛（AIC）脑电信号特征提取与识别：省赛三等奖｜2026
-
+- APMCM 2026 英文学术写作赛项 C 题：非洲企鹅海上声学通信与回放响应。团队于 11 月提交英文论文及支撑材料。
 - 中国高校计算机大赛 · 团体程序设计天梯赛｜2026 参赛经历
 
 ## 技术栈
@@ -291,6 +293,8 @@
 ## 公开仓库与作品
 
 - [**humanize-and-verify**](https://github.com/Dsegnr/humanize-and-verify)　独立 Agent Skill：代码注释、中英文写作与交付材料复核。
+- [aic2026-ssvep](https://github.com/Dsegnr/aic2026-ssvep) · SSVEP 推理代码与冻结模型。
+- [xiaoxing-desktop](https://github.com/Dsegnr/xiaoxing-desktop) · 支持自定义动作包的独立桌宠。
 - [changtu-lingkong](https://github.com/Dsegnr/changtu-lingkong)　畅途灵控 · 多路口交通协同与 GIS 决策工作台
 - [Class](https://github.com/Dsegnr/Class)　Class · 班级事务空间
 

@@ -59,9 +59,9 @@ Social practice: university-organized summer community service and winter hometo
 
 ### [AIC · EEG feature extraction and recognition (SSVEP)](https://github.com/Dsegnr/aic2026-ssvep)
 
-<strong>Provincial Third Prize · Completed | Role:</strong> algorithm development and evaluation
+<strong>Provincial Third Prize · Completed | Role:</strong> team lead, algorithm development and evaluation
 
-Developed an SSVEP EEG signal-classification pipeline covering signal preprocessing, feature modeling, classifier training and evaluation, with controlled comparisons, independent result checks and reproducible archives. Provincial Third Prize. Completed on November 29, 2026. The organizer reported 90.97% formal algorithm accuracy; this was not independently recomputed from formal ground truth. Code and frozen models: https://github.com/Dsegnr/aic2026-ssvep.
+Led SSVEP preprocessing, feature modeling and algorithm evaluation, coordinated controlled comparisons, and checked the results. The organizer reported 90.97% accuracy.
 
 
 ### [Xingtu · Job-capability knowledge graph platform](https://github.com/Talent-Star-Map/XINGTU)
@@ -109,6 +109,8 @@ Award: Henan Provincial Second Prize, 10th China (International) Sensor Innovati
 
 <strong>Technologies：</strong>Python · SUMO · SuperMap GIS · React · TypeScript
 
+The original Changtu Lingkong team project entered the AI + Cities track of the university’s 2nd iFlytek Cup in 2025.
+
 - Built connected-network simulations with cross-junction vehicle tracking and trip-time measurements; compared fixed, pressure-based and joint control, including downstream capacity, spillback and per-vehicle outcomes.
 - Developed map playback, phase timelines, plan comparisons and task records; implemented path isolation, hash checks, task persistence and SuperMap query adapters.
 - Published frontend and portable-module source; full replay assets and third-party SDKs are not distributed. Field validation remains outstanding.
@@ -131,7 +133,7 @@ Award: Henan Provincial Second Prize, 10th China (International) Sensor Innovati
 
 ### [Noise-adaptive quantum compiler](https://github.com/Dsegnr/ccf-quantum-compiler)
 
-<strong>CCF Quantum Computing Programming Challenge | Role:</strong> algorithm implementation and evaluation
+<strong>CCF Quantum Computing Programming Challenge | Role:</strong> team lead, algorithm implementation and evaluation
 
 <strong>Technologies:</strong> Python, Cirq, SABRE, NISQ
 
@@ -213,11 +215,12 @@ First author of the Science Data Bank dataset **Landslide monitoring data (2017�
 - China International College Students' Innovation Competition (2026): Provincial Third Prize | Jialiang Guard · team member
 - China Undergraduate Mathematical Contest in Modeling (高教社杯): Henan Provincial First Prize | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)
 
-- Blue Bridge Cup: Provincial First Prize and National Finals Third Prize, C/C++ University Group B | 2026
+- 17th Lanqiao Cup National Software and Information Technology Competition: Provincial First Prize and National Finals Third Prize, C/C++ University Group B | 2026
+- AIC EEG Feature Extraction and Recognition (SSVEP) | Provincial Third Prize · Completed | 2026
 - AIC urban multimodal object-detection task: Provincial Third Prize | 2026
 - APMCM (Chinese-language event): Second Prize, undergraduate division | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)
 - Huashu Cup: National Third Prize, undergraduate division | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/huashubei-2026)
-- Challenge Cup: college-level Second Prize | 2026
+- Challenge Cup, business plan competition: Second Prize, School of Information Science and Engineering preliminary round, for “粮心”守护 (grain storage monitoring), March 2026. [School results](https://computer.haut.edu.cn/info/1008/31132.htm)
 - Henan University of Technology “Three Good Student” award for 2025 | May 2026
 
 ## Certificates
@@ -239,8 +242,7 @@ The Copyright Protection Center of China accepted five software copyright regist
 
 - Zhengda Cup National College Student Market Research and Analysis Competition: passed the individual knowledge test with 87 points; preparing for the team practical competition.
 
-- AIC EEG Feature Extraction and Recognition (SSVEP) | Provincial Third Prize · Completed | 2026
-
+- 2026 APMCM English-language track, Problem C: acoustic communication and playback responses of African penguins at sea. The team submitted its paper and supporting materials in November.
 - Group Programming Ladder Tournament (中国高校计算机大赛·团体程序设计天梯赛) | 2026 participation
 
 ## Technology stack
@@ -263,6 +265,8 @@ The Copyright Protection Center of China accepted five software copyright regist
 ## Public repositories and works
 
 - [**humanize-and-verify**](https://github.com/Dsegnr/humanize-and-verify)　Standalone Agent Skill for code comments, Chinese/English prose and artifact consistency review.
+- [aic2026-ssvep](https://github.com/Dsegnr/aic2026-ssvep) · SSVEP inference code and frozen model.
+- [xiaoxing-desktop](https://github.com/Dsegnr/xiaoxing-desktop) · Configurable Electron desktop companion.
 - [changtu-lingkong](https://github.com/Dsegnr/changtu-lingkong)　Changtu Lingkong · Traffic coordination and GIS workbench
 - [Class](https://github.com/Dsegnr/Class)　Class · Class administration workspace
 
