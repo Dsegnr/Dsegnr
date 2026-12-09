@@ -18,7 +18,7 @@
 - <strong>独立科研：</strong>持续开展跨被试脑电情感识别研究，独立推进问题分析、模型设计、代码实现、实验验证与结果分析；以第一作者在Science Data Bank发布滑坡监测复现数据与代码。
 - <strong>工程开发：</strong>除硬件外，独立完成边坡哨兵的前端、后端、数据库和核心软件算法；参与星图团队开发，承担业务模块、个人经历三维图谱、系统验证、部署迁移与版本发布。
 - <strong>算法与建模：</strong>具备算法实现、预测建模、仿真优化和结果验证经验；担任高教社杯、APMCM及华数杯队长，获河南赛区省级一等奖、本科组二等奖及本科生组全国三等奖；蓝桥杯获河南赛区一等奖、全国总决赛三等奖。
-- <strong>AI工具与开源：</strong>将竞赛、工程与写作实践整理为可复用工具，独立构建并开源数模竞赛全流程Skill与Python/SQLite指挥台，以及代码与写作成果复核Skill。
+- <strong>AI工具与开源：</strong>将竞赛、工程与写作实践整理为可复用工具，独立构建并开源数模竞赛全流程Skill与Python/SQLite指挥台，代码与写作成果复核Skill，以及科研证据工作台 eeg-research-desk。
 
 ## 专业技能
 
@@ -190,6 +190,12 @@
 >
 > 提供安装说明与可运行示例；Windows / Linux、Python 3.10 / 3.12 四组自动测试通过。
 
+### [科研证据工作台 · eeg-research-desk](https://github.com/Dsegnr/eeg-research-desk)
+
+**个人构建 · 已开源**　｜　Codex Skill · Python
+
+独立构建并开源面向跨被试 EEG 研究的科研证据工作台 Skill，覆盖论文与源码审查、评测口径核验、负结果检索及证据关联汇报与交接。配套可配置的只读本地检索脚本、空白模板和虚构示例。
+
 ### [Humanize and Verify · 代码与写作成果复核 Skill](https://github.com/Dsegnr/humanize-and-verify)
 
 **个人构建 · 已开源**　｜　Agent Skill · 中文 / English
@@ -292,6 +298,7 @@
 
 ## 公开仓库与作品
 
+- [**eeg-research-desk**](https://github.com/Dsegnr/eeg-research-desk)　独立科研工作流 Skill：源码与评测审查、负结果检索及证据关联汇报。
 - [**humanize-and-verify**](https://github.com/Dsegnr/humanize-and-verify)　独立 Agent Skill：代码注释、中英文写作与交付材料复核。
 - [aic2026-ssvep](https://github.com/Dsegnr/aic2026-ssvep) · SSVEP 推理代码与冻结模型。
 - [xiaoxing-desktop](https://github.com/Dsegnr/xiaoxing-desktop) · 支持自定义动作包的独立桌宠。

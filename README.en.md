@@ -13,7 +13,7 @@ Computer Science undergraduate at Henan University of Technology, 2025 cohort. I
 - <strong>Independent research:</strong> Independently advance cross-subject EEG emotion-recognition research, from problem analysis and model design to implementation, experiments and result analysis; first author of a Science Data Bank publication of landslide monitoring reproduction data and code.
 - <strong>Software engineering:</strong> Independently built Landslide Sentinel's frontend, backend, database and core software algorithms, with hardware handled by teammates; contributed business modules, an interactive 3D experience graph, system validation, deployment migration and releases to Xingtu.
 - <strong>Algorithms and modeling:</strong> Experience in algorithm implementation, predictive modeling, simulation, optimization and validation. Captain in CUMCM, APMCM and Huashu Cup, earning Henan Provincial First Prize, undergraduate Second Prize and undergraduate National Third Prize respectively; Blue Bridge Cup Provincial First Prize and National Finals Third Prize.
-- <strong>AI tools and open source:</strong> Independently built and open-sourced a modeling-contest Agent Skill with a Python/SQLite CLI, and a standalone Skill for reviewing code, writing and delivered artifacts.
+- <strong>AI tools and open source:</strong> Independently built and open-sourced a modeling-contest Agent Skill with a Python/SQLite CLI, a standalone Skill for reviewing code, writing and delivered artifacts, and an evidence-driven EEG research workflow Skill.
 
 ## Technical skills
 
@@ -167,6 +167,12 @@ The original Changtu Lingkong team project entered the AI + Cities track of the 
 >
 > Built an AI Skill from mathematical-modeling contest experience, covering source reading, problem selection, modeling, experiments, paper writing and submission preparation. Its Python CLI records experiments, claims, reviews and decisions in SQLite and uses file hashes to detect changes in evidence and submission materials. Includes runnable examples; all four Windows/Linux and Python 3.10/3.12 CI combinations pass.
 
+### [EEG Research Desk · Evidence-driven research workflow](https://github.com/Dsegnr/eeg-research-desk)
+
+**Independent project · Open source** ｜ Codex Skill · Python
+
+Built and open-sourced a standalone Codex skill for cross-subject EEG research, covering paper-to-code review, evaluation audits, negative-result retrieval, and evidence-linked reports and handoffs. Includes a configurable read-only local search script, blank templates, and synthetic examples.
+
 ### [Humanize and Verify · Code and writing review Skill](https://github.com/Dsegnr/humanize-and-verify)
 
 **Independently built · Open source** | Agent Skill · Chinese / English
@@ -264,6 +270,7 @@ The Copyright Protection Center of China accepted five software copyright regist
 
 ## Public repositories and works
 
+- [**eeg-research-desk**](https://github.com/Dsegnr/eeg-research-desk)　Standalone research workflow Skill for code/evaluation audits, negative-result retrieval, and evidence-linked reporting.
 - [**humanize-and-verify**](https://github.com/Dsegnr/humanize-and-verify)　Standalone Agent Skill for code comments, Chinese/English prose and artifact consistency review.
 - [aic2026-ssvep](https://github.com/Dsegnr/aic2026-ssvep) · SSVEP inference code and frozen model.
 - [xiaoxing-desktop](https://github.com/Dsegnr/xiaoxing-desktop) · Configurable Electron desktop companion.

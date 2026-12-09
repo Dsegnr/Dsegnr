@@ -15,6 +15,7 @@
 | 算法 | [量子编译器](https://github.com/Dsegnr/ccf-quantum-compiler) | 噪声自适应SABRE布局、路由与评测 |
 | 数模 | [数学建模作品集](https://github.com/Dsegnr/math-modeling) | 高教社杯、APMCM和华数杯，三项作品分别保留论文与代码 |
 | 工具 | [mcm-contest-command](https://github.com/Dsegnr/mcm-contest-command) | 数模全流程Agent Skill与Python/SQLite CLI；MIT |
+| 工具 | [eeg-research-desk](https://github.com/Dsegnr/eeg-research-desk) | 科研证据工作流 Skill、只读本地检索、通用模板与虚构示例；MIT |
 | 工具 | [humanize-and-verify](https://github.com/Dsegnr/humanize-and-verify) | 独立的代码、写作和交付成果复核Skill；MIT |
 | 方案 | [心聆](https://github.com/Dsegnr/xinling-mental-health) | 青少年心理筛查方案与计划书，尚未实现和验证平台 |
 
