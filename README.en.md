@@ -234,14 +234,14 @@ First author of the Science Data Bank dataset **Landslide monitoring data (2017�
 - CET-4: 497.
 - Intermediate Industrial Internet Platform Development Engineer.
 
-## Software copyright applications
+## Software copyright registrations
 
-The Copyright Protection Center of China accepted five software copyright registration applications. I am listed first on three applications and sixth on two.
+Four software copyright registrations were granted on 2026-12-08: first-listed copyright holder on three and sixth-listed on one. One additional application remains listed as accepted; its certificate has not been verified.
 
-- Xingtu Intelligent Résumé Parsing and Management Software V1.0 (星图智能简历解析与简历管理软件) | First-listed copyright holder | Accepted 2026-11-02
-- Landslide Multisensor Fusion and Impulse-Wave Risk Estimation Software V1.0 (滑坡多传感器融合与涌浪风险估算软件) | First-listed copyright holder | Accepted 2026-11-02
-- Landslide Sentinel Collaborative Sensing and Early Warning System V1.0 (边坡哨兵滑坡灾害协同感知与预警系统) | First-listed copyright holder | Accepted 2026-11-02
-- Enterprise Job Capability Graph Evolution Analysis and Intelligent Matching System V1.0 (企业岗位能力图谱演化分析与智能匹配系统) | Sixth-listed copyright holder | Accepted 2026-11-02
+- Xingtu Intelligent Résumé Parsing and Management Software V1.0 (星图智能简历解析与简历管理软件) | First-listed copyright holder | Registered 2026-12-08 | 2026SR1302972
+- Landslide Multisensor Fusion and Impulse-Wave Risk Estimation Software V1.0 (滑坡多传感器融合与涌浪风险估算软件) | First-listed copyright holder | Registered 2026-12-08 | 2026SR1302957
+- Landslide Sentinel Collaborative Sensing and Early Warning System V1.0 (边坡哨兵滑坡灾害协同感知与预警系统) | First-listed copyright holder | Registered 2026-12-08 | 2026SR1302961
+- Enterprise Job Capability Graph Evolution Analysis and Intelligent Matching System V1.0 (企业岗位能力图谱演化分析与智能匹配系统) | Sixth-listed copyright holder | Registered 2026-12-08 | 2026SR1303141
 - Intelligent Job Matching and Diagnosis System for Job Seekers V1.0 (面向求职者的智能人岗匹配与诊断系统) | Sixth-listed copyright holder | Accepted 2026-11-03
 
 ## Other competition experience
