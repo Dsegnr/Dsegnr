@@ -1,8 +1,8 @@
 <p align="center"><a href="README.md">中文</a>　｜　<b>English</b></p>
 
-# Jiahao (Dsegnr) Wang · 王佳豪
+# Jiahao (Leo) Wang · 王佳豪
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header.svg"><img src="assets/header-light.svg" width="100%" alt="Jiahao (Dsegnr) Wang · 王佳豪"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header.svg"><img src="assets/header-light.svg" width="100%" alt="Jiahao (Leo) Wang · 王佳豪"></picture>
 
 Computer Science undergraduate at Henan University of Technology, 2025 cohort. Inaugural member of the [Feiniao Innovation Program](https://cs.haut.edu.cn/info/1421/8304.htm), [Institute of Complexity Science](https://cs.haut.edu.cn/).
 
@@ -68,7 +68,7 @@ Led SSVEP preprocessing, feature modeling and algorithm evaluation, coordinated 
 
 <strong>Team project · Ongoing development | Role:</strong> application, 3D graph and interaction development; validation and production releases
 
-<strong>Competition entries:</strong> Jie Bang Gua Shuai; the AI + Education track of the 3rd Xunfei Cup.
+<strong>Competition entries:</strong> Jie Bang Gua Shuai; I led XINGTU to the semifinals of the 3rd iFlytek Cup at Henan University of Technology (AI + Education track, December 2026).
 
 <strong>Technologies:</strong> React, TypeScript, FastAPI, SQLAlchemy, MySQL, MongoDB, Neo4j, Docker
 
@@ -288,7 +288,7 @@ Four software copyright registrations were granted on 2026-12-08: first-listed c
 - [<strong>math-modeling</strong>](https://github.com/Dsegnr/math-modeling)　Mathematical-modeling works: CUMCM, APMCM and Huashu Cup papers, code, data and results.
 - [<strong>ccf-quantum-compiler</strong>](https://github.com/Dsegnr/ccf-quantum-compiler)　Noise-adaptive quantum compiler for the 2026 CCF Quantum Computing Programming Challenge algorithm track; includes a 21-page technical report.
 - [<strong>xinling-mental-health</strong>](https://github.com/Dsegnr/xinling-mental-health)　Xinling multimodal adolescent mental-health screening proposal, with LaTeX source and illustrations.
-- [<strong>Dsegnr.github.io</strong>](https://github.com/Dsegnr/Dsegnr.github.io)　Source for the personal website and résumé.
+- [<strong>Leo · GitHub Pages</strong>](https://github.com/Dsegnr/Dsegnr.github.io)　Source for the personal website and résumé.
 
 ## Milestones
 

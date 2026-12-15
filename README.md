@@ -1,5 +1,5 @@
 <p align="center"><b>中文</b>　｜　<a href="README.en.md">English</a></p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header.svg"><img src="assets/header-light.svg" width="100%" alt="Jiahao (Dsegnr) Wang · 王佳豪"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header.svg"><img src="assets/header-light.svg" width="100%" alt="Jiahao (Leo) Wang · 王佳豪"></picture>
 
 <h3 align="center">跨被试脑电情感识别 · 多模态视觉感知 · 人工智能应用</h3>
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="https://dsegnr.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/homepage.svg"><img src="assets/badges/homepage-light.svg" alt="Homepage"></picture></a>
   <a href="https://dsegnr.github.io/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/resume.svg"><img src="assets/badges/resume-light.svg" alt="Resume PDF"></picture></a>
   <a href="https://github.com/Dsegnr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/github.svg"><img src="assets/badges/github-light.svg" alt="GitHub"></picture></a>
-  <a href="https://www.linkedin.com/in/jiahao-wang-286b70450/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linkedin.svg"><img src="assets/badges/linkedin-light.svg" alt="LinkedIn · Jiahao (Dsegnr) Wang"></picture></a>
+  <a href="https://www.linkedin.com/in/jiahao-wang-286b70450/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linkedin.svg"><img src="assets/badges/linkedin-light.svg" alt="LinkedIn · Jiahao (Leo) Wang"></picture></a>
 </p>
 <p align="center"><a href="#个人概述">个人概述</a> · <a href="#专业技能">专业技能</a> · <a href="#科研经历">科研经历</a> · <a href="#项目经历">项目经历</a> · <a href="#竞赛与荣誉">竞赛与荣誉</a></p>
 
@@ -79,7 +79,7 @@
 
 <strong>团队项目 · 持续开发与迭代</strong>　｜　<strong>角色：</strong>业务模块、三维图谱与交互开发，系统验证及部署发布
 
-<strong>参赛经历：</strong>“揭榜挂帅”赛项、第三届“讯飞杯”AI+教育方向。
+<strong>参赛经历：</strong>“揭榜挂帅”赛项；担任第三届“讯飞杯”AI+教育方向队长，带队入围半决赛。
 
 <strong>技术栈：</strong>React · TypeScript · FastAPI · SQLAlchemy · MySQL · MongoDB · Neo4j · Docker
 
@@ -316,7 +316,7 @@
 - [<strong>math-modeling</strong>](https://github.com/Dsegnr/math-modeling)　数学建模竞赛作品：高教社杯、APMCM 与华数杯的论文、代码、数据与结果表
 - [<strong>ccf-quantum-compiler</strong>](https://github.com/Dsegnr/ccf-quantum-compiler)　噪声自适应量子编译器（2026 CCF 量旋杯 · 算法赛道，含 21 页作品说明文档）
 - [<strong>xinling-mental-health</strong>](https://github.com/Dsegnr/xinling-mental-health)　心聆 · 青少年心理健康多模态智能筛查平台（项目计划书、LaTeX 源码与配图）
-- [<strong>Dsegnr.github.io</strong>](https://github.com/Dsegnr/Dsegnr.github.io)　本主页与简历的源码
+- [<strong>Leo · GitHub Pages</strong>](https://github.com/Dsegnr/Dsegnr.github.io)　本主页与简历的源码
 
 ## 成长记录
 

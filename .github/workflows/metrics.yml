@@ -82,7 +82,7 @@ jobs:
           mkdir -p pages/metrics
           cp github-metrics.svg github-metrics-light.svg pages/metrics/
           cd pages
-          git config user.name "Dsegnr"
+          git config user.name "Jiahao (Leo) Wang"
           git config user.email "3660157476@qq.com"
           git add metrics
           if git diff --staged --quiet; then
