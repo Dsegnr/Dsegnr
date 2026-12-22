@@ -12,11 +12,10 @@ Computer Science undergraduate at Henan University of Technology, 2025 cohort. I
 
 ## Profile
 
-- **Research**　I design and evaluate models for cross-subject EEG emotion recognition. I also published landslide monitoring data and code on Science Data Bank as first author.
-- **Software engineering**　I built the frontend, backend, database and core algorithms for Landslide Sentinel. My teammates handled the hardware. At Xingtu, I worked on application features, an interactive 3D experience graph, system testing, deployment migrations and releases.
-- **Data and communications**　I built Looktrace to check stock by color and size across 15,356 distinct variants from six retailers. I also built a surface water conductivity simulator that accepts remote changes to its reporting interval.
-- **Algorithms and modeling**　I led teams in CUMCM, APMCM and the Huashu Cup. I won first prize in Henan and third prize in the national finals of the Lanqiao Cup C/C++ competition.
-- **Open source**　I turned recurring tasks into tools for other developers and researchers, including a modeling contest Skill and Python/SQLite CLI, EEG Research Desk and Humanize and Verify for code and writing reviews.
+- <strong>Independent research:</strong> Independently advance cross-subject EEG emotion-recognition research, from problem analysis and model design to implementation, experiments and result analysis; first author of a Science Data Bank publication of landslide monitoring reproduction data and code.
+- <strong>Software engineering:</strong> Independently built Landslide Sentinel's frontend, backend, database and core software algorithms, with hardware handled by teammates; contributed business modules, an interactive 3D experience graph, system validation, deployment migration and releases to Xingtu. Developed Looktrace to validate inventory by size across retailers and built a surface water conductivity simulator with remote reporting controls over TCP.
+- <strong>Algorithms and modeling:</strong> Experience in algorithm implementation, predictive modeling, simulation, optimization and validation. Captain in CUMCM, APMCM and Huashu Cup, earning Henan Provincial First Prize, undergraduate Second Prize and undergraduate National Third Prize respectively; Blue Bridge Cup Provincial First Prize and National Finals Third Prize.
+- <strong>AI tools and open source:</strong> Independently built and open-sourced a modeling-contest Agent Skill with a Python/SQLite CLI, a standalone Skill for reviewing code, writing and delivered artifacts, and an evidence-driven EEG research workflow Skill.
 
 ## Honors
 
