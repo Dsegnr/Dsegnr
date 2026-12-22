@@ -68,6 +68,22 @@
 
 [查看公开项目与工具总览](PROJECTS.md)
 
+### [Looktrace · 按尺码核对商品库存](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)
+
+**个人项目 · 2026.12**　｜　Python · SQLite · FastAPI
+
+同一件商品可能有货，但顾客要的尺码已经售罄。我用 Python 采集六家商户的商品数据，在 SQLite 中按颜色和尺码保存带时间的库存快照，共覆盖 15,356 个去重规格。目录和详情页的库存冲突时，系统保留两份记录并标为待确认。
+
+在 After hours 中选择 M 码并切换日期，可以只替换售罄的工装裤，保留另外两件，整套仍为 416 美元。
+
+[体验库存变化](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)　·　[查看模特同款与推荐搭配](https://dsegnr.github.io/looktrace/v2/#shop/lobby-lights)
+
+### [地表水电导率模拟设备](https://dsegnr.github.io/#project-water)
+
+**Python 课程项目 · 2026.12**
+
+用 Python 模拟地表水电导率监测设备，按 HJ 212—2017 组帧并校验 CRC。接收端按字节解析 TCP 数据流，保留未收完整的帧，支持查询和调整上报间隔、停止上报。
+
 ### [AIC · 脑电信号特征提取与识别（SSVEP）](https://github.com/Dsegnr/aic2026-ssvep)
 
 <strong>省赛三等奖 · 已结项</strong>　｜　<strong>角色：</strong>队长，负责算法开发与评测

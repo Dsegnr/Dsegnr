@@ -4,6 +4,8 @@
 
 | 方向 | 项目 | 内容 |
 | --- | --- | --- |
+| 工程 | [Looktrace](https://dsegnr.github.io/looktrace/v2/#stock/after-hours) | 六家商户的尺码库存快照、冲突核验和缺货替换，提供交互演示 |
+| 课程 | [地表水电导率模拟设备](https://dsegnr.github.io/#project-water) | Python 实现 HJ 212—2017 报文收发、CRC 校验和上报间隔控制，公开项目说明 |
 | 工程 | [星图 XINGTU](https://github.com/Talent-Star-Map/XINGTU) | 团队岗位能力图谱与人岗匹配平台，负责业务模块、三维图谱、验证和部署，带队入围第三届讯飞杯半决赛 |
 | 工程 | [边坡哨兵](https://github.com/Dsegnr/landslide-sentinel-web) | 河南赛区省级二等奖；负责软件系统。线上演示已下线，可下载 Web 源码并在本地体验 |
 | 工程 | [畅途灵控](https://github.com/Dsegnr/changtu-lingkong) | 多路口仿真、控制验证和GIS工作台；阶段归档 |

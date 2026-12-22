@@ -57,6 +57,20 @@ Social practice: university-organized summer community service and winter hometo
 
 [Browse all public projects and tools](PROJECTS.md)
 
+### [Looktrace · Stock by size](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)
+
+**Personal project · December 2026** | Python · SQLite · FastAPI
+
+A product can be in stock while your size is sold out. I collected dated snapshots of 15,356 distinct variants across six retailers and tracked availability by color and size. When a listing and its product page disagree, Looktrace keeps both readings and marks stock as unconfirmed.
+
+[Try size M in After hours](https://dsegnr.github.io/looktrace/v2/#stock/after-hours). Switch dates and replace the sold-out cargo pants while keeping the other two pieces and the $416 total. [Compare a photographed jacket with suggested pairings](https://dsegnr.github.io/looktrace/v2/#shop/lobby-lights).
+
+### [Surface water conductivity simulator](https://dsegnr.github.io/#project-water)
+
+**Python coursework · December 2026**
+
+I built a simulated monitoring device using HJ 212–2017. The receiver reads TCP data one frame at a time, buffers partial frames and checks the CRC. The device handles commands to query or change the reporting interval and stop reporting.
+
 ### [AIC · EEG feature extraction and recognition (SSVEP)](https://github.com/Dsegnr/aic2026-ssvep)
 
 <strong>Provincial Third Prize · Completed | Role:</strong> team lead, algorithm development and evaluation
