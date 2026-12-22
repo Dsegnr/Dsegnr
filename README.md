@@ -9,22 +9,37 @@
   <a href="https://github.com/Dsegnr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/github.svg"><img src="assets/badges/github-light.svg" alt="GitHub"></picture></a>
   <a href="https://www.linkedin.com/in/jiahao-wang-286b70450/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badges/linkedin.svg"><img src="assets/badges/linkedin-light.svg" alt="LinkedIn · Jiahao (Leo) Wang"></picture></a>
 </p>
-<p align="center"><a href="#个人概述">个人概述</a> · <a href="#专业技能">专业技能</a> · <a href="#科研经历">科研经历</a> · <a href="#项目经历">项目经历</a> · <a href="#竞赛与荣誉">竞赛与荣誉</a></p>
+<p align="center"><a href="#个人概述">个人概述</a> · <a href="#竞赛与荣誉">竞赛与荣誉</a> · <a href="#专业技能">专业技能</a> · <a href="#科研经历">科研经历</a> · <a href="#项目经历">项目经历</a></p>
 
 河南工业大学计算机科学与技术 2025 级本科生，[复杂性科学研究院](https://cs.haut.edu.cn/)「[飞鸟创新实验班](https://cs.haut.edu.cn/info/1421/8304.htm)」2025 级首届成员。
 
 ## 个人概述
 
-- <strong>独立科研：</strong>持续开展跨被试脑电情感识别研究，独立推进问题分析、模型设计、代码实现、实验验证与结果分析；以第一作者在Science Data Bank发布滑坡监测复现数据与代码。
-- <strong>工程开发：</strong>除硬件外，独立完成边坡哨兵的前端、后端、数据库和核心软件算法；参与星图团队开发，承担业务模块、个人经历三维图谱、系统验证、部署迁移与版本发布。
-- <strong>算法与建模：</strong>具备算法实现、预测建模、仿真优化和结果验证经验；担任高教社杯、APMCM及华数杯队长，获河南赛区省级一等奖、本科组二等奖及本科生组全国三等奖；蓝桥杯获河南赛区一等奖、全国总决赛三等奖。
-- <strong>AI工具与开源：</strong>将竞赛、工程与写作实践整理为可复用工具，独立构建并开源数模竞赛全流程Skill与Python/SQLite指挥台，代码与写作成果复核Skill，以及科研证据工作台 eeg-research-desk。
+- **独立科研**　我研究跨被试脑电情感识别，独立完成模型设计、训练和实验评估。另以第一作者在 Science Data Bank 发布滑坡监测复现数据与代码。
+- **软件工程**　独立完成边坡哨兵的前后端、数据库与核心算法，硬件由队友负责。在星图团队负责业务模块、个人经历三维图谱、系统验证、部署迁移与版本发布。
+- **数据与通信**　在 Looktrace 中按颜色和尺码核对 6 家零售商的 15,356 个商品规格。开发地表水电导率模拟设备，实现数据上报和远程调整上报间隔。
+- **算法与建模**　担任高教社杯、APMCM 和华数杯队长，负责建模、仿真优化与结果验证。蓝桥杯 C/C++ 组获河南赛区一等奖和全国总决赛三等奖。
+- **开源工具**　将数模比赛、科研复核和工程交付中的常用步骤整理成开源工具，包括数模竞赛 Skill 与 Python/SQLite 指挥台、科研证据工作台 eeg-research-desk 和代码与写作复核工具 Humanize and Verify。
+
+## 竞赛与荣誉
+
+- 第十七届蓝桥杯全国大学生软件和信息技术大赛：C/C++ 程序设计大学 B 组河南赛区一等奖、全国总决赛三等奖｜2026
+- 高教社杯全国大学生数学建模竞赛：河南赛区省级一等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)）
+- APMCM 亚太地区大学生数学建模竞赛（中文赛项）：本科组二等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)）
+- “华数杯”全国大学生数学建模竞赛：本科生组全国三等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/huashubei-2026)）
+- 第十届中国（国际）传感器创新创业大赛：河南赛区省级二等奖｜2026 · 边坡哨兵
+- 中国国际大学生创新大赛（2026）：省级三等奖｜嘉粮守护 · 团队成员
+- 第八届全球校园人工智能算法精英大赛（AIC）脑电信号特征提取与识别：省赛三等奖｜2026
+- 全球校园人工智能算法精英大赛（AIC）多模态目标检测赛项：省赛三等奖｜2026
+- “挑战杯”中国大学生创业计划大赛：信息学院初赛二等奖｜“粮心”守护 · 2026.03 · [学院公示](https://computer.haut.edu.cn/info/1008/31132.htm)
+- 河南工业大学 2025 年度“三好学生”｜2026.05
 
 ## 专业技能
 
 - <strong>深度学习与模型设计：</strong>掌握 PyTorch 模型构建、训练与评估方法，熟悉 Mamba／状态空间模型、Transformer 及图结构建模；具备时空特征建模、实验设计、对照分析与训练效率优化能力。
 - <strong>大模型应用与 Agent 开发：</strong>熟悉大模型 API 集成、提示词设计、结构化信息抽取与原文证据校验；具备 Agent Skill、配套 CLI 及任务工作流设计能力；了解 RAG、语义检索与知识图谱检索。
-- <strong>Python 与数据分析：</strong>熟练掌握 Python，熟悉模块化、面向对象与异步编程，以及 NumPy、pandas、Matplotlib；具备数据清洗、统计分析、可视化和 SQLite 数据管理能力。
+- **Python 与数据工程**　使用 Python、NumPy、pandas 和 Matplotlib 采集、清洗、分析和展示数据。用 SQLite 保存带时间戳的库存快照，按商品规格去重，交叉核对目录与详情页，保留冲突记录。熟悉面向对象与异步编程。
+- **设备通信与协议**　按 HJ 212—2017 组帧，解析 TCP 字节流，缓存不完整报文并校验 CRC。支持查询、调整上报间隔和远程停止上报。
 - <strong>算法与数学建模：</strong>熟悉时序预测、三维几何连通判定、蒙特卡洛模拟与优化建模，掌握随机森林、XGBoost、ARIMAX 及 SHAP 的建模与分析方法；具备问题抽象、算法实现、仿真优化及 Cirq／SABRE 量子线路映射与路由优化能力。
 - <strong>Web 全栈与三维交互：</strong>熟悉 React、TypeScript、FastAPI、SQLAlchemy 和 Three.js，具备前后端架构设计、业务模块开发、接口联调与交互式三维可视化能力；熟悉 MySQL、MongoDB、Neo4j，具备数据库设计与迁移能力。
 - <strong>软件测试与实验评测：</strong>具备单元测试、边界测试、异常场景分析及独立评测工具开发能力，熟悉 mAP 指标计算与校验；具备实验配置管理、结果复核、可复现归档与跨文件一致性检查能力。
@@ -68,28 +83,18 @@
 
 [查看公开项目与工具总览](PROJECTS.md)
 
-### [Looktrace · 按尺码核对商品库存](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)
+### [边坡哨兵 · 滑坡监测与分级预警系统](https://github.com/Dsegnr/landslide-sentinel-web)
 
-**个人项目 · 2026.12**　｜　Python · SQLite · FastAPI
+<strong>团队项目 · 独立完成软件系统开发</strong> ｜ 第十届中国（国际）传感器创新创业大赛河南赛区省级二等奖
 
-同一件商品可能有货，但顾客要的尺码已经售罄。我用 Python 采集六家商户的商品数据，在 SQLite 中按颜色和尺码保存带时间的库存快照，共覆盖 15,356 个去重规格。目录和详情页的库存冲突时，系统保留两份记录并标为待确认。
+<strong>技术栈：</strong>Python · React · TypeScript · FastAPI · SQLAlchemy · 三维可视化
 
-在 After hours 中选择 M 码并切换日期，可以只替换售罄的工装裤，保留另外两件，整套仍为 416 美元。
+围绕边坡监测场景，结合监测数据分析与 Web 系统，提供监测点管理、设备状态、分级预警、历史记录及三维地形展示。
 
-[体验库存变化](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)　·　[查看模特同款与推荐搭配](https://dsegnr.github.io/looktrace/v2/#shop/lobby-lights)
+- 除硬件外，独立完成前端、后端、数据库及核心软件算法开发，打通监测数据处理、分级预警、历史记录与三维可视化，完成系统测试及部署。
+- 线上演示已下线。公开仓库提供 Web 源码和本地运行说明。三维场景用于监测与地形关系展示。相关公开数据成果见下方 ScienceDB 条目。
 
-### [地表水电导率模拟设备](https://dsegnr.github.io/#project-water)
-
-**Python 课程项目 · 2026.12**
-
-用 Python 模拟地表水电导率监测设备，按 HJ 212—2017 组帧并校验 CRC。接收端按字节解析 TCP 数据流，保留未收完整的帧，支持查询和调整上报间隔、停止上报。
-
-### [AIC · 脑电信号特征提取与识别（SSVEP）](https://github.com/Dsegnr/aic2026-ssvep)
-
-<strong>省赛三等奖 · 已结项</strong>　｜　<strong>角色：</strong>队长，负责算法开发与评测
-
-负责 SSVEP 信号预处理、特征建模与算法评测，组织实验对照与结果复核。赛方反馈正式算法准确率为 90.97%。
-
+[本地运行说明](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
 
 ### [星图 · 岗位能力图谱动态演化与分析系统](https://github.com/Talent-Star-Map/XINGTU)
 
@@ -113,68 +118,15 @@
 
 - 新增小星连续透明视频网页交互与媒体带宽优化；另开展离线简历 BERT 技能抽取、资格判断及评测流程，当前尚未接入生产。
 
-### [小星 · 独立桌面伴侣](https://github.com/Dsegnr/xiaoxing-desktop)
+### [Looktrace · 按尺码核对商品库存](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)
 
-<strong>个人项目 · 已开源</strong> ｜ Electron · TypeScript
+**个人项目 · 2026.12**　｜　Python · SQLite · FastAPI
 
-独立构建 Electron 透明视频桌宠，提供16段正式动作、共享状态机与播放器；支持大小、暂停、自动散步、托盘恢复及动作包配置，无需星图账号、后端或 API 密钥。
+同一件商品可能有货，但顾客要的尺码已经售罄。我用 Python 采集六家商户的商品数据，在 SQLite 中按颜色和尺码保存带时间的库存快照，共覆盖 15,356 个去重规格。目录和详情页的库存冲突时，系统保留两份记录并标为待确认。
 
-### [边坡哨兵 · 滑坡监测与分级预警系统](https://github.com/Dsegnr/landslide-sentinel-web)
+在 After hours 中选择 M 码并切换日期，可以只替换售罄的工装裤，保留另外两件，整套仍为 416 美元。
 
-<strong>团队项目 · 独立完成软件系统开发</strong> ｜ 第十届中国（国际）传感器创新创业大赛河南赛区省级二等奖
-
-<strong>技术栈：</strong>Python · React · TypeScript · FastAPI · SQLAlchemy · 三维可视化
-
-围绕边坡监测场景，结合监测数据分析与 Web 系统，提供监测点管理、设备状态、分级预警、历史记录及三维地形展示。
-
-- 除硬件外，独立完成前端、后端、数据库及核心软件算法开发，打通监测数据处理、分级预警、历史记录与三维可视化，完成系统测试及部署。
-- 线上演示已下线。公开仓库提供 Web 源码和本地运行说明。三维场景用于监测与地形关系展示。相关公开数据成果见下方 ScienceDB 条目。
-
-[本地运行说明](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
-
-### [畅途灵控 · 多路口交通协同与 GIS 决策工作台](https://github.com/Dsegnr/changtu-lingkong)
-
-<strong>路网仿真、控制验证与工作台开发 · 阶段归档</strong>
-
-<strong>技术栈：</strong>Python · SUMO · SuperMap GIS · React · TypeScript
-
-2025 年，随团队以畅途灵控参加学校第二届“讯飞杯”AI+城市方向。
-
-延续早期畅途灵控方向，研究多路口交通信号协同，构建策略对照、地图回放与证据追溯工作台。
-
-- 构建连通路网仿真，跟踪同车跨路口身份与全程耗时；比较固定、压力与联合控制，分析下游接收空间、回堵及逐车损益。
-- 开发地图回放、相位时间线、方案对照及任务记录；实现资源路径隔离、哈希校验、任务存储及 SuperMap 空间查询适配。
-- 公开正式前端及可迁移模块源码；完整回放资产和第三方 SDK 未分发，现场验证尚未完成。
-
-
-### [城市场景视觉多模态目标检测](https://github.com/Dsegnr/aic2026-multimodal-detection)
-
-<strong>AIC 省赛三等奖</strong>　｜　<strong>角色：</strong>参赛成员
-
-<strong>技术栈：</strong>PyTorch · D-FINE · YOLO · 多模态融合
-
-全球校园人工智能算法精英大赛“面向城市场景的视觉多模态目标检测”赛题项目。
-
-- 围绕可见光、红外与深度信息开展多模态目标检测研究，完成数据对齐、特征融合与模型评测；获省赛三等奖。
-
-### [Sentinel · 安全研判与防御工作台](https://github.com/Dsegnr/sentinel-secops)
-
-<strong>个人项目 · 原型持续完善中</strong>　｜　<strong>技术栈：</strong>Python · FastAPI · Jinja2 · PowerShell · pytest
-
-面向个人与小团队的本地安全研判工具原型，提供命令行和 Web 工作台，集成公开情报查询、证据报告、主机安全基线检查及资产与告警管理。
-
-- 实现域名／URL、IP 与邮件分析、结构化报告生成、SHA-256 证据清单导出，以及案件归档、资产与告警管理；支持 Windows 安全基线比对、加固脚本审阅与可选的大模型报告解释。
-- 代码测试覆盖研判规则、证据导出、安全基线检查及告警流程；公开版本不包含个人知识库、案件或实际配置。
-
-### [噪声自适应量子编译器](https://github.com/Dsegnr/ccf-quantum-compiler)
-
-<strong>CCF 量旋杯 · 算法赛道</strong>　｜　<strong>角色：</strong>队长，负责算法实现与评测
-
-<strong>技术栈：</strong>Python · Cirq · SABRE · NISQ
-
-基于 SABRE 映射算法，面向 NISQ 硬件开展量子线路布局与路由的噪声自适应优化。
-
-- 实现噪声感知路由、多策略初始布局与正反向交替优化；公开题评测综合评分 0.7550。
+[体验库存变化](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)　·　[查看模特同款与推荐搭配](https://dsegnr.github.io/looktrace/v2/#shop/lobby-lights)
 
 ### [数学建模与工具](https://github.com/Dsegnr/math-modeling)
 
@@ -206,19 +158,27 @@
 >
 > 提供安装说明与可运行示例；Windows / Linux、Python 3.10 / 3.12 四组自动测试通过。
 
-### [科研证据工作台 · eeg-research-desk](https://github.com/Dsegnr/eeg-research-desk)
+### [AIC · 脑电信号特征提取与识别（SSVEP）](https://github.com/Dsegnr/aic2026-ssvep)
 
-**个人构建 · 已开源**　｜　Codex Skill · Python
+<strong>省赛三等奖 · 已结项</strong>　｜　<strong>角色：</strong>队长，负责算法开发与评测
 
-独立构建并开源面向跨被试 EEG 研究的科研证据工作台 Skill，覆盖论文与源码审查、评测口径核验、负结果检索及证据关联汇报与交接。配套可配置的只读本地检索脚本、空白模板和虚构示例。
+负责 SSVEP 信号预处理、特征建模与算法评测，组织实验对照与结果复核。赛方反馈正式算法准确率为 90.97%。
 
-### [Humanize and Verify · 代码与写作成果复核 Skill](https://github.com/Dsegnr/humanize-and-verify)
 
-**个人构建 · 已开源**　｜　Agent Skill · 中文 / English
+### [畅途灵控 · 多路口交通协同与 GIS 决策工作台](https://github.com/Dsegnr/changtu-lingkong)
 
-将软件登记、课程工程与科研写作中的实践经验，整理成独立的 Agent Skill，覆盖代码注释整理、中英文表达改进，以及源码、图表和交付文件的一致性复核。
+<strong>路网仿真、控制验证与工作台开发 · 阶段归档</strong>
 
-- 设计代码、写作、交付材料三个模块，保留程序行为、技术事实与真实来源；提供安装说明、案例和合成示例。
+<strong>技术栈：</strong>Python · SUMO · SuperMap GIS · React · TypeScript
+
+2025 年，随团队以畅途灵控参加学校第二届“讯飞杯”AI+城市方向。
+
+延续早期畅途灵控方向，研究多路口交通信号协同，构建策略对照、地图回放与证据追溯工作台。
+
+- 构建连通路网仿真，跟踪同车跨路口身份与全程耗时；比较固定、压力与联合控制，分析下游接收空间、回堵及逐车损益。
+- 开发地图回放、相位时间线、方案对照及任务记录；实现资源路径隔离、哈希校验、任务存储及 SuperMap 空间查询适配。
+- 公开正式前端及可迁移模块源码；完整回放资产和第三方 SDK 未分发，现场验证尚未完成。
+
 
 ### [Class · 班级事务空间](https://github.com/Dsegnr/Class)
 
@@ -233,11 +193,66 @@
 
 [班级站点（需授权登录）](https://47.105.102.3/collect/)
 
+### [城市场景视觉多模态目标检测](https://github.com/Dsegnr/aic2026-multimodal-detection)
+
+<strong>AIC 省赛三等奖</strong>　｜　<strong>角色：</strong>参赛成员
+
+<strong>技术栈：</strong>PyTorch · D-FINE · YOLO · 多模态融合
+
+全球校园人工智能算法精英大赛“面向城市场景的视觉多模态目标检测”赛题项目。
+
+- 围绕可见光、红外与深度信息开展多模态目标检测研究，完成数据对齐、特征融合与模型评测；获省赛三等奖。
+
+### [科研证据工作台 · eeg-research-desk](https://github.com/Dsegnr/eeg-research-desk)
+
+**个人构建 · 已开源**　｜　Codex Skill · Python
+
+独立构建并开源面向跨被试 EEG 研究的科研证据工作台 Skill，覆盖论文与源码审查、评测口径核验、负结果检索及证据关联汇报与交接。配套可配置的只读本地检索脚本、空白模板和虚构示例。
+
+### [噪声自适应量子编译器](https://github.com/Dsegnr/ccf-quantum-compiler)
+
+<strong>CCF 量旋杯 · 算法赛道</strong>　｜　<strong>角色：</strong>队长，负责算法实现与评测
+
+<strong>技术栈：</strong>Python · Cirq · SABRE · NISQ
+
+基于 SABRE 映射算法，面向 NISQ 硬件开展量子线路布局与路由的噪声自适应优化。
+
+- 实现噪声感知路由、多策略初始布局与正反向交替优化；公开题评测综合评分 0.7550。
+
 ### 嘉粮守护 · 粮食库存数量实时在线检测系统
 
 <strong>中国国际大学生创新大赛（2026）省级三等奖</strong>　｜　<strong>角色：</strong>团队成员
 
 参赛项目全称为“嘉粮守护，科技先行—基于激光雷达的粮食库存数量实时在线检测系统”，参加高教主赛道本科生创意组。团队以激光雷达三维测量和智能视频分析为核心，面向粮仓库存数量检测、异常预警与远程监管需求开展项目。
+
+### [Sentinel · 安全研判与防御工作台](https://github.com/Dsegnr/sentinel-secops)
+
+<strong>个人项目 · 原型持续完善中</strong>　｜　<strong>技术栈：</strong>Python · FastAPI · Jinja2 · PowerShell · pytest
+
+面向个人与小团队的本地安全研判工具原型，提供命令行和 Web 工作台，集成公开情报查询、证据报告、主机安全基线检查及资产与告警管理。
+
+- 实现域名／URL、IP 与邮件分析、结构化报告生成、SHA-256 证据清单导出，以及案件归档、资产与告警管理；支持 Windows 安全基线比对、加固脚本审阅与可选的大模型报告解释。
+- 代码测试覆盖研判规则、证据导出、安全基线检查及告警流程；公开版本不包含个人知识库、案件或实际配置。
+
+### [地表水电导率模拟设备](https://dsegnr.github.io/#project-water)
+
+**Python 课程项目 · 2026.12**
+
+用 Python 模拟地表水电导率监测设备，按 HJ 212—2017 组帧并校验 CRC。接收端按字节解析 TCP 数据流，保留未收完整的帧，支持查询和调整上报间隔、停止上报。
+
+### [小星 · 独立桌面伴侣](https://github.com/Dsegnr/xiaoxing-desktop)
+
+<strong>个人项目 · 已开源</strong> ｜ Electron · TypeScript
+
+独立构建 Electron 透明视频桌宠，提供16段正式动作、共享状态机与播放器；支持大小、暂停、自动散步、托盘恢复及动作包配置，无需星图账号、后端或 API 密钥。
+
+### [Humanize and Verify · 代码与写作成果复核 Skill](https://github.com/Dsegnr/humanize-and-verify)
+
+**个人构建 · 已开源**　｜　Agent Skill · 中文 / English
+
+将软件登记、课程工程与科研写作中的实践经验，整理成独立的 Agent Skill，覆盖代码注释整理、中英文表达改进，以及源码、图表和交付文件的一致性复核。
+
+- 设计代码、写作、交付材料三个模块，保留程序行为、技术事实与真实来源；提供安装说明、案例和合成示例。
 
 ### [心聆 · 青少年心理健康多模态智能筛查平台](https://github.com/Dsegnr/xinling-mental-health)
 
@@ -256,21 +271,6 @@
 以**第一作者**在 Science Data Bank 发布《三峡库区白家包滑坡2017–2024年监测数据与双时间尺度分级预警方法的复现数据与代码》（V1，2026.10.14），整理监测资料、处理结果与复现材料。
 
 [DOI: 10.57760/sciencedb.014lj](https://doi.org/10.57760/sciencedb.014lj) · [数据集页面](https://www.scidb.cn/detail?dataSetId=7bc8827743a441cc9d881e3f7d181a16)
-
-## 竞赛与荣誉
-
-- 第十届中国（国际）传感器创新创业大赛：河南赛区省级二等奖｜2026 · 边坡哨兵
-
-- 中国国际大学生创新大赛（2026）：省级三等奖｜嘉粮守护 · 团队成员
-- 高教社杯全国大学生数学建模竞赛：河南赛区省级一等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)）
-
-- 第十七届蓝桥杯全国大学生软件和信息技术大赛：C/C++ 程序设计大学 B 组河南赛区一等奖、全国总决赛三等奖｜2026
-- 第八届全球校园人工智能算法精英大赛（AIC）脑电信号特征提取与识别：省赛三等奖｜2026
-- 全球校园人工智能算法精英大赛（AIC）多模态目标检测赛项：省赛三等奖｜2026
-- APMCM 亚太地区大学生数学建模竞赛（中文赛项）：本科组二等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)）
-- “华数杯”全国大学生数学建模竞赛：本科生组全国三等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/huashubei-2026)）
-- “挑战杯”中国大学生创业计划大赛：信息学院初赛二等奖｜“粮心”守护 · 2026.03 · [学院公示](https://computer.haut.edu.cn/info/1008/31132.htm)
-- 河南工业大学 2025 年度“三好学生”｜2026.05
 
 ## 证书
 

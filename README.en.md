@@ -8,22 +8,39 @@ Computer Science undergraduate at Henan University of Technology, 2025 cohort. I
 
 [Email](mailto:3660157476@qq.com) · [Website](https://dsegnr.github.io) · [Résumé PDF](https://dsegnr.github.io/resume.pdf) · [Full résumé](https://dsegnr.github.io/resume-full.pdf) · [LinkedIn](https://www.linkedin.com/in/jiahao-wang-286b70450/)
 
+[Profile](#profile) · [Honors](#honors) · [Technical skills](#technical-skills) · [Research](#research-experience) · [Projects](#project-experience)
+
 ## Profile
 
-- <strong>Independent research:</strong> Independently advance cross-subject EEG emotion-recognition research, from problem analysis and model design to implementation, experiments and result analysis; first author of a Science Data Bank publication of landslide monitoring reproduction data and code.
-- <strong>Software engineering:</strong> Independently built Landslide Sentinel's frontend, backend, database and core software algorithms, with hardware handled by teammates; contributed business modules, an interactive 3D experience graph, system validation, deployment migration and releases to Xingtu.
-- <strong>Algorithms and modeling:</strong> Experience in algorithm implementation, predictive modeling, simulation, optimization and validation. Captain in CUMCM, APMCM and Huashu Cup, earning Henan Provincial First Prize, undergraduate Second Prize and undergraduate National Third Prize respectively; Blue Bridge Cup Provincial First Prize and National Finals Third Prize.
-- <strong>AI tools and open source:</strong> Independently built and open-sourced a modeling-contest Agent Skill with a Python/SQLite CLI, a standalone Skill for reviewing code, writing and delivered artifacts, and an evidence-driven EEG research workflow Skill.
+- **Research**　I design and evaluate models for cross-subject EEG emotion recognition. I also published landslide monitoring data and code on Science Data Bank as first author.
+- **Software engineering**　I built the frontend, backend, database and core algorithms for Landslide Sentinel. My teammates handled the hardware. At Xingtu, I worked on application features, an interactive 3D experience graph, system testing, deployment migrations and releases.
+- **Data and communications**　I built Looktrace to check stock by color and size across 15,356 distinct variants from six retailers. I also built a surface water conductivity simulator that accepts remote changes to its reporting interval.
+- **Algorithms and modeling**　I led teams in CUMCM, APMCM and the Huashu Cup. I won first prize in Henan and third prize in the national finals of the Lanqiao Cup C/C++ competition.
+- **Open source**　I turned recurring tasks into tools for other developers and researchers, including a modeling contest Skill and Python/SQLite CLI, EEG Research Desk and Humanize and Verify for code and writing reviews.
+
+## Honors
+
+- 17th Lanqiao Cup National Software and Information Technology Competition: Provincial First Prize and National Finals Third Prize, C/C++ University Group B | 2026
+- China Undergraduate Mathematical Contest in Modeling (高教社杯): Henan Provincial First Prize | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)
+- APMCM (Chinese-language event): Second Prize, undergraduate division | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)
+- Huashu Cup: National Third Prize, undergraduate division | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/huashubei-2026)
+- 10th China (International) Sensor Innovation and Entrepreneurship Competition: Henan Provincial Second Prize | 2026 · Landslide Sentinel
+- China International College Students' Innovation Competition (2026): Provincial Third Prize | Jialiang Guard · team member
+- AIC EEG Feature Extraction and Recognition (SSVEP) | Provincial Third Prize · Completed | 2026
+- AIC urban multimodal object-detection task: Provincial Third Prize | 2026
+- Challenge Cup, business plan competition: Second Prize, School of Information Science and Engineering preliminary round, for “粮心”守护 (grain storage monitoring), March 2026. [School results](https://computer.haut.edu.cn/info/1008/31132.htm)
+- Henan University of Technology “Three Good Student” award for 2025 | May 2026
 
 ## Technical skills
 
-- <strong>Deep learning and model design:</strong>Proficient in PyTorch model development, training and evaluation; familiar with Mamba/state space models, Transformers and graph representations. Capable of spatiotemporal modeling, experimental design, controlled analysis and training-efficiency optimization.
-- <strong>LLM applications and Agent development:</strong>Skilled in LLM API integration, prompt design, structured extraction and source-evidence validation; capable of designing Agent Skills, supporting CLIs and task workflows. Familiar with the fundamentals of RAG, semantic retrieval and knowledge-graph retrieval.
-- <strong>Python and data analysis:</strong>Proficient in Python; familiar with modular, object-oriented and asynchronous programming, NumPy, pandas and Matplotlib. Capable of data cleaning, statistical analysis, visualization and SQLite data management.
-- <strong>Algorithms and mathematical modeling:</strong>Familiar with time-series prediction, 3D connectivity, Monte Carlo simulation, optimization modeling, random forests, XGBoost, ARIMAX and SHAP. Capable of problem formulation, algorithm implementation, simulation optimization and quantum-circuit mapping/routing optimization with Cirq/SABRE.
-- <strong>Full-stack web and 3D interaction:</strong>Familiar with React, TypeScript, FastAPI, SQLAlchemy and Three.js; capable of frontend/backend architecture design, business-module development, API integration and interactive 3D visualization. Familiar with MySQL, MongoDB and Neo4j, including database design and migration.
-- <strong>Software testing and experimental evaluation:</strong>Capable of unit and boundary testing, exceptional-case analysis and independent evaluation-tool development; familiar with mAP calculation and validation. Skilled in experiment configuration management, result verification, reproducible archives and cross-artifact consistency checks.
-- <strong>Deployment, operations and technical documentation:</strong>Familiar with Linux, Docker Compose, SSH and Git; capable of container deployment, HTTPS configuration, migration verification, backup/recovery and version rollback. Skilled in LaTeX/Word typesetting, technical diagrams and engineering documentation.
+- <strong>Deep learning and model design:</strong> Proficient in PyTorch model development, training and evaluation; familiar with Mamba/state space models, Transformers and graph representations. Capable of spatiotemporal modeling, experimental design, controlled analysis and training-efficiency optimization.
+- <strong>LLM applications and Agent development:</strong> Skilled in LLM API integration, prompt design, structured extraction and source-evidence validation; capable of designing Agent Skills, supporting CLIs and task workflows. Familiar with the fundamentals of RAG, semantic retrieval and knowledge-graph retrieval.
+- **Python and data engineering**　I use Python, NumPy, pandas and Matplotlib for data collection, cleaning, analysis and visualization. In Looktrace, I store dated snapshots in SQLite, deduplicate variants and preserve conflicting stock readings for review. I also use object-oriented and asynchronous Python.
+- **Device communications**　I implemented HJ 212–2017 message framing over TCP, buffering for incomplete frames and CRC checks. The simulator supports remote commands to query or change the reporting interval and stop reports.
+- <strong>Algorithms and mathematical modeling:</strong> Familiar with time-series prediction, 3D connectivity, Monte Carlo simulation, optimization modeling, random forests, XGBoost, ARIMAX and SHAP. Capable of problem formulation, algorithm implementation, simulation optimization and quantum-circuit mapping/routing optimization with Cirq/SABRE.
+- <strong>Full-stack web and 3D interaction:</strong> Familiar with React, TypeScript, FastAPI, SQLAlchemy and Three.js; capable of frontend/backend architecture design, business-module development, API integration and interactive 3D visualization. Familiar with MySQL, MongoDB and Neo4j, including database design and migration.
+- <strong>Software testing and experimental evaluation:</strong> Capable of unit and boundary testing, exceptional-case analysis and independent evaluation-tool development; familiar with mAP calculation and validation. Skilled in experiment configuration management, result verification, reproducible archives and cross-artifact consistency checks.
+- <strong>Deployment, operations and technical documentation:</strong> Familiar with Linux, Docker Compose, SSH and Git; capable of container deployment, HTTPS configuration, migration verification, backup/recovery and version rollback. Skilled in LaTeX/Word typesetting, technical diagrams and engineering documentation.
 
 ## Education
 
@@ -57,26 +74,18 @@ Social practice: university-organized summer community service and winter hometo
 
 [Browse all public projects and tools](PROJECTS.md)
 
-### [Looktrace · Stock by size](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)
+### [Landslide Sentinel · Monitoring and graded warning](https://github.com/Dsegnr/landslide-sentinel-web)
 
-**Personal project · December 2026** | Python · SQLite · FastAPI
+<strong>Team project · independent software-system development</strong>
 
-A product can be in stock while your size is sold out. I collected dated snapshots of 15,356 distinct variants across six retailers and tracked availability by color and size. When a listing and its product page disagree, Looktrace keeps both readings and marks stock as unconfirmed.
+<strong>Technologies:</strong> Python · React · TypeScript · FastAPI · SQLAlchemy · 3D visualization
 
-[Try size M in After hours](https://dsegnr.github.io/looktrace/v2/#stock/after-hours). Switch dates and replace the sold-out cargo pants while keeping the other two pieces and the $416 total. [Compare a photographed jacket with suggested pairings](https://dsegnr.github.io/looktrace/v2/#shop/lobby-lights).
+- Developed the frontend, backend, database and core software algorithms, covering monitoring-data processing, graded warnings, historical records and 3D visualization; handled testing and deployment. Hardware was developed by teammates.
+- The hosted demo has been retired. The public repository contains the Web source and local setup instructions. Third-party frameworks and upstream data retain their original attribution.
 
-### [Surface water conductivity simulator](https://dsegnr.github.io/#project-water)
+[Local setup guide](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
 
-**Python coursework · December 2026**
-
-I built a simulated monitoring device using HJ 212–2017. The receiver reads TCP data one frame at a time, buffers partial frames and checks the CRC. The device handles commands to query or change the reporting interval and stop reporting.
-
-### [AIC · EEG feature extraction and recognition (SSVEP)](https://github.com/Dsegnr/aic2026-ssvep)
-
-<strong>Provincial Third Prize · Completed | Role:</strong> team lead, algorithm development and evaluation
-
-Led SSVEP preprocessing, feature modeling and algorithm evaluation, coordinated controlled comparisons, and checked the results. The organizer reported 90.97% accuracy.
-
+Award: Henan Provincial Second Prize, 10th China (International) Sensor Innovation and Entrepreneurship Competition (2026).
 
 ### [Xingtu · Job-capability knowledge graph platform](https://github.com/Talent-Star-Map/XINGTU)
 
@@ -100,58 +109,13 @@ A platform for job information, capability graphs, résumé management, and job�
 
 - Added continuous transparent-video Xiaoxing web interactions and media bandwidth optimization. Separately developed an offline resume BERT extraction, eligibility and evaluation pipeline; it is not deployed to production.
 
-### [Xiaoxing · Standalone desktop companion](https://github.com/Dsegnr/xiaoxing-desktop)
+### [Looktrace · Stock by size](https://dsegnr.github.io/looktrace/v2/#stock/after-hours)
 
-Electron transparent-video companion with 16 motion clips, configurable motion packs, local size and wandering preferences, tray recovery and a shared motion state machine. Runs without a XINGTU account, backend or API key.
+**Personal project · December 2026** | Python · SQLite · FastAPI
 
-### [Landslide Sentinel · Monitoring and graded warning](https://github.com/Dsegnr/landslide-sentinel-web)
+A product can be in stock while your size is sold out. I collected dated snapshots of 15,356 distinct variants across six retailers and tracked availability by color and size. When a listing and its product page disagree, Looktrace keeps both readings and marks stock as unconfirmed.
 
-<strong>Team project · independent software-system development</strong>
-
-<strong>Technologies:</strong> Python · React · TypeScript · FastAPI · SQLAlchemy · 3D visualization
-
-- Developed the frontend, backend, database and core software algorithms, covering monitoring-data processing, graded warnings, historical records and 3D visualization; handled testing and deployment. Hardware was developed by teammates.
-- The hosted demo has been retired. The public repository contains the Web source and local setup instructions. Third-party frameworks and upstream data retain their original attribution.
-
-[Local setup guide](https://github.com/Dsegnr/landslide-sentinel-web/blob/main/docs/DEMO.md)
-
-Award: Henan Provincial Second Prize, 10th China (International) Sensor Innovation and Entrepreneurship Competition (2026).
-
-### [Changtu Lingkong · Traffic coordination and GIS workbench](https://github.com/Dsegnr/changtu-lingkong)
-
-<strong>Network simulation, control evaluation and workbench development · archived stage</strong>
-
-<strong>Technologies：</strong>Python · SUMO · SuperMap GIS · React · TypeScript
-
-The original Changtu Lingkong team project entered the AI + Cities track of the university’s 2nd iFlytek Cup in 2025.
-
-- Built connected-network simulations with cross-junction vehicle tracking and trip-time measurements; compared fixed, pressure-based and joint control, including downstream capacity, spillback and per-vehicle outcomes.
-- Developed map playback, phase timelines, plan comparisons and task records; implemented path isolation, hash checks, task persistence and SuperMap query adapters.
-- Published frontend and portable-module source; full replay assets and third-party SDKs are not distributed. Field validation remains outstanding.
-
-
-### [Urban visual multimodal object detection](https://github.com/Dsegnr/aic2026-multimodal-detection)
-
-<strong>AIC Provincial Third Prize | Role:</strong> competition team member
-
-<strong>Technologies:</strong> PyTorch, D-FINE, YOLO, multimodal fusion
-
-- Participated in visible-light, infrared, and depth-based object detection, including alignment, feature fusion, and evaluation; awarded Provincial Third Prize.
-
-### [Sentinel · Defensive security triage workbench](https://github.com/Dsegnr/sentinel-secops)
-
-<strong>Personal project · Prototype in development | Technologies:</strong> Python, FastAPI, Jinja2, PowerShell, pytest
-
-- Built a local CLI and Web workbench for public-source domain, URL, IP and email analysis, structured reports, SHA-256 evidence manifests, case archiving and asset/alert management.
-- Implemented Windows baseline comparison and reviewable hardening scripts, with optional LLM report interpretation. Code tests cover core rules and workflows; the public repository excludes personal knowledge, cases and actual configuration.
-
-### [Noise-adaptive quantum compiler](https://github.com/Dsegnr/ccf-quantum-compiler)
-
-<strong>CCF Quantum Computing Programming Challenge | Role:</strong> team lead, algorithm implementation and evaluation
-
-<strong>Technologies:</strong> Python, Cirq, SABRE, NISQ
-
-- Implemented noise-aware routing, multiple initial layouts, and forward–backward optimization for NISQ hardware. Archived public-set score: 0.7550.
+[Try size M in After hours](https://dsegnr.github.io/looktrace/v2/#stock/after-hours). Switch dates and replace the sold-out cargo pants while keeping the other two pieces and the $416 total. [Compare a photographed jacket with suggested pairings](https://dsegnr.github.io/looktrace/v2/#shop/lobby-lights).
 
 ### [Mathematical modeling and tools](https://github.com/Dsegnr/math-modeling)
 
@@ -181,19 +145,25 @@ The original Changtu Lingkong team project entered the AI + Cities track of the 
 >
 > Built an AI Skill from mathematical-modeling contest experience, covering source reading, problem selection, modeling, experiments, paper writing and submission preparation. Its Python CLI records experiments, claims, reviews and decisions in SQLite and uses file hashes to detect changes in evidence and submission materials. Includes runnable examples; all four Windows/Linux and Python 3.10/3.12 CI combinations pass.
 
-### [EEG Research Desk · Evidence-driven research workflow](https://github.com/Dsegnr/eeg-research-desk)
+### [AIC · EEG feature extraction and recognition (SSVEP)](https://github.com/Dsegnr/aic2026-ssvep)
 
-**Independent project · Open source** ｜ Codex Skill · Python
+<strong>Provincial Third Prize · Completed | Role:</strong> team lead, algorithm development and evaluation
 
-Built and open-sourced a standalone Codex skill for cross-subject EEG research, covering paper-to-code review, evaluation audits, negative-result retrieval, and evidence-linked reports and handoffs. Includes a configurable read-only local search script, blank templates, and synthetic examples.
+Led SSVEP preprocessing, feature modeling and algorithm evaluation, coordinated controlled comparisons, and checked the results. The organizer reported 90.97% accuracy.
 
-### [Humanize and Verify · Code and writing review Skill](https://github.com/Dsegnr/humanize-and-verify)
 
-**Independently built · Open source** | Agent Skill · Chinese / English
+### [Changtu Lingkong · Traffic coordination and GIS workbench](https://github.com/Dsegnr/changtu-lingkong)
 
-Built a standalone Agent Skill from software-documentation, coursework and research-writing experience. It covers code-comment cleanup, Chinese and English prose editing, and consistency checks across source code, figures and delivered files.
+<strong>Network simulation, control evaluation and workbench development · archived stage</strong>
 
-- Designed three modules for code, writing and artifacts, with protections for program behavior, technical facts and attribution; published installation instructions, cases and synthetic examples.
+<strong>Technologies：</strong>Python · SUMO · SuperMap GIS · React · TypeScript
+
+The original Changtu Lingkong team project entered the AI + Cities track of the university’s 2nd iFlytek Cup in 2025.
+
+- Built connected-network simulations with cross-junction vehicle tracking and trip-time measurements; compared fixed, pressure-based and joint control, including downstream capacity, spillback and per-vehicle outcomes.
+- Developed map playback, phase timelines, plan comparisons and task records; implemented path isolation, hash checks, task persistence and SuperMap query adapters.
+- Published frontend and portable-module source; full replay assets and third-party SDKs are not distributed. Field validation remains outstanding.
+
 
 ### [Class · Class administration workspace](https://github.com/Dsegnr/Class)
 
@@ -206,11 +176,58 @@ Built a standalone Agent Skill from software-documentation, coursework and resea
 
 [Class site (authorized login required)](https://47.105.102.3/collect/)
 
+### [Urban visual multimodal object detection](https://github.com/Dsegnr/aic2026-multimodal-detection)
+
+<strong>AIC Provincial Third Prize | Role:</strong> competition team member
+
+<strong>Technologies:</strong> PyTorch, D-FINE, YOLO, multimodal fusion
+
+- Participated in visible-light, infrared, and depth-based object detection, including alignment, feature fusion, and evaluation; awarded Provincial Third Prize.
+
+### [EEG Research Desk · Evidence-driven research workflow](https://github.com/Dsegnr/eeg-research-desk)
+
+**Independent project · Open source** ｜ Codex Skill · Python
+
+Built and open-sourced a standalone Codex skill for cross-subject EEG research, covering paper-to-code review, evaluation audits, negative-result retrieval, and evidence-linked reports and handoffs. Includes a configurable read-only local search script, blank templates, and synthetic examples.
+
+### [Noise-adaptive quantum compiler](https://github.com/Dsegnr/ccf-quantum-compiler)
+
+<strong>CCF Quantum Computing Programming Challenge | Role:</strong> team lead, algorithm implementation and evaluation
+
+<strong>Technologies:</strong> Python, Cirq, SABRE, NISQ
+
+- Implemented noise-aware routing, multiple initial layouts, and forward–backward optimization for NISQ hardware. Archived public-set score: 0.7550.
+
 ### Jialiang Guard · Real-time grain inventory monitoring
 
 <strong>Provincial Third Prize, China International College Students' Innovation Competition (2026)</strong> | <strong>Role:</strong> team member
 
 Participated in the Higher Education Main Track, Undergraduate Creative Group, with “嘉粮守护，科技先行—基于激光雷达的粮食库存数量实时在线检测系统”. The team project combines LiDAR-based 3D measurement with intelligent video analysis for grain inventory measurement, anomaly alerts and remote monitoring.
+
+### [Sentinel · Defensive security triage workbench](https://github.com/Dsegnr/sentinel-secops)
+
+<strong>Personal project · Prototype in development | Technologies:</strong> Python, FastAPI, Jinja2, PowerShell, pytest
+
+- Built a local CLI and Web workbench for public-source domain, URL, IP and email analysis, structured reports, SHA-256 evidence manifests, case archiving and asset/alert management.
+- Implemented Windows baseline comparison and reviewable hardening scripts, with optional LLM report interpretation. Code tests cover core rules and workflows; the public repository excludes personal knowledge, cases and actual configuration.
+
+### [Surface water conductivity simulator](https://dsegnr.github.io/#project-water)
+
+**Python coursework · December 2026**
+
+I built a simulated monitoring device using HJ 212–2017. The receiver reads TCP data one frame at a time, buffers partial frames and checks the CRC. The device handles commands to query or change the reporting interval and stop reporting.
+
+### [Xiaoxing · Standalone desktop companion](https://github.com/Dsegnr/xiaoxing-desktop)
+
+Electron transparent-video companion with 16 motion clips, configurable motion packs, local size and wandering preferences, tray recovery and a shared motion state machine. Runs without a XINGTU account, backend or API key.
+
+### [Humanize and Verify · Code and writing review Skill](https://github.com/Dsegnr/humanize-and-verify)
+
+**Independently built · Open source** | Agent Skill · Chinese / English
+
+Built a standalone Agent Skill from software-documentation, coursework and research-writing experience. It covers code-comment cleanup, Chinese and English prose editing, and consistency checks across source code, figures and delivered files.
+
+- Designed three modules for code, writing and artifacts, with protections for program behavior, technical facts and attribution; published installation instructions, cases and synthetic examples.
 
 ### [Xinling · Multimodal adolescent mental-health screening platform](https://github.com/Dsegnr/xinling-mental-health)
 
@@ -227,21 +244,6 @@ Participated in the Higher Education Main Track, Undergraduate Creative Group, w
 First author of the Science Data Bank dataset **Landslide monitoring data (2017–2024) and reproduction materials for a dual-timescale graded warning method at Baijiabao, Three Gorges Reservoir** (Chinese title: 三峡库区白家包滑坡2017–2024年监测数据与双时间尺度分级预警方法的复现数据与代码). V1 published October 14, 2026.
 
 [DOI: 10.57760/sciencedb.014lj](https://doi.org/10.57760/sciencedb.014lj) · [Dataset page](https://www.scidb.cn/detail?dataSetId=7bc8827743a441cc9d881e3f7d181a16)
-
-## Honors
-
-- 10th China (International) Sensor Innovation and Entrepreneurship Competition: Henan Provincial Second Prize | 2026 · Landslide Sentinel
-
-- China International College Students' Innovation Competition (2026): Provincial Third Prize | Jialiang Guard · team member
-- China Undergraduate Mathematical Contest in Modeling (高教社杯): Henan Provincial First Prize | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)
-
-- 17th Lanqiao Cup National Software and Information Technology Competition: Provincial First Prize and National Finals Third Prize, C/C++ University Group B | 2026
-- AIC EEG Feature Extraction and Recognition (SSVEP) | Provincial Third Prize · Completed | 2026
-- AIC urban multimodal object-detection task: Provincial Third Prize | 2026
-- APMCM (Chinese-language event): Second Prize, undergraduate division | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)
-- Huashu Cup: National Third Prize, undergraduate division | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/huashubei-2026)
-- Challenge Cup, business plan competition: Second Prize, School of Information Science and Engineering preliminary round, for “粮心”守护 (grain storage monitoring), March 2026. [School results](https://computer.haut.edu.cn/info/1008/31132.htm)
-- Henan University of Technology “Three Good Student” award for 2025 | May 2026
 
 ## Certificates
 
