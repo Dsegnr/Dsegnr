@@ -19,6 +19,7 @@ Computer Science undergraduate at Henan University of Technology, 2025 cohort. I
 
 ## Honors
 
+- **Grand Prize** (sole top award, CNY 3,000 team prize) · 3rd iFLYTEK Cup AI+ Innovation Competition, Henan University of Technology | XINGTU team captain | Dec 2026
 - 17th Lanqiao Cup National Software and Information Technology Competition: Provincial First Prize and National Finals Third Prize, C/C++ University Group B | 2026
 - China Undergraduate Mathematical Contest in Modeling (高教社杯): Henan Provincial First Prize | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)
 - APMCM (Chinese-language event): Second Prize, undergraduate division | 2026 · [Paper and code](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)
@@ -90,7 +91,7 @@ Award: Henan Provincial Second Prize, 10th China (International) Sensor Innovati
 
 <strong>Team project · Ongoing development | Role:</strong> application, 3D graph and interaction development; validation and production releases
 
-<strong>Competition entries:</strong> Jie Bang Gua Shuai; I led XINGTU to the semifinals of the 3rd iFlytek Cup at Henan University of Technology (AI + Education track, December 2026).
+<strong>Competitions:</strong> I led XINGTU to the Grand Prize in the 3rd iFLYTEK Cup AI+ Innovation Competition (AI + Education track), jointly organized by the School of Artificial Intelligence and Big Data at Henan University of Technology and iFLYTEK Co., Ltd. We also entered Jie Bang Gua Shuai.
 
 <strong>Technologies:</strong> React, TypeScript, FastAPI, SQLAlchemy, MySQL, MongoDB, Neo4j, Docker
 

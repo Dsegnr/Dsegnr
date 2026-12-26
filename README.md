@@ -22,6 +22,7 @@
 
 ## 竞赛与荣誉
 
+- 河南工业大学第三届“讯飞杯”AI+创新应用大赛｜**特等奖**（全赛唯一最高奖，团队奖金 3,000 元）｜星图 · 队长｜2026.12
 - 第十七届蓝桥杯全国大学生软件和信息技术大赛：C/C++ 程序设计大学 B 组河南赛区一等奖、全国总决赛三等奖｜2026
 - 高教社杯全国大学生数学建模竞赛：河南赛区省级一等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/cumcm-2026)）
 - APMCM 亚太地区大学生数学建模竞赛（中文赛项）：本科组二等奖｜2026　（[论文与代码](https://github.com/Dsegnr/math-modeling/tree/main/apmcm-2026)）
@@ -99,7 +100,7 @@
 
 <strong>团队项目 · 持续开发与迭代</strong>　｜　<strong>角色：</strong>业务模块、三维图谱与交互开发，系统验证及部署发布
 
-<strong>参赛经历：</strong>“揭榜挂帅”赛项；担任第三届“讯飞杯”AI+教育方向队长，带队入围半决赛。
+<strong>参赛经历：</strong>担任星图队长，带队在河南工业大学第三届“讯飞杯”AI+创新应用大赛（AI+教育方向）获特等奖。赛事由人工智能与大数据学院与科大讯飞股份有限公司共同承办。星图还参加了“揭榜挂帅”赛项。
 
 <strong>技术栈：</strong>React · TypeScript · FastAPI · SQLAlchemy · MySQL · MongoDB · Neo4j · Docker
 
